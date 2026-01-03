@@ -1,0 +1,41 @@
+h1{
+    font-size: 80px;
+    user-select: none;
+}
+h2{
+    font-size: 80px;
+}
+button{
+    font-size: 50px;
+    width: 150px;
+    height: 80px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgb(43, 36, 36);
+    border: none;
+    cursor: pointer;
+    user-select: none;
+}
+.clock{
+    display: flex;
+    user-select: none;
+    
+}
+
+.b1{
+    background-color: rgb(30, 214, 30);
+}
+.b2{
+    background-color: rgb(241, 36, 36);
+}
+.b3{
+    background-color: rgb(39, 39, 177);
+}
+.start-active{
+    pointer-events: none;
+    opacity: 0.5;
+}
+.stop-active{
+    pointer-events: none;
+    opacity: 0.5;
+
+}
